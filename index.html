@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cristian Galo - 12111261</title>
+  <link rel="stylesheet" href="css/framework7.bundle.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .page-content {
+      background: #f3f3f3;
+      padding-bottom: 70px;
+    }
+
+    .titulo {
+      color: #2f27ff;
+      font-size: 28px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .categorias {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+    }
+
+    .producto {
+      text-align: center;
+    }
+
+    .producto img {
+      width: 100%;
+      max-width: 110px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+
+    .producto h3 {
+      margin: 5px 0;
+      font-size: 18px;
+    }
+
+    .producto p {
+      margin: 0 0 6px;
+      font-size: 13px;
+      color: gray;
+    }
+
+    .precio {
+      color: red;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .azul {
+      color: #2f27ff;
+    }
+  </style>
+</head>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<body>
+  <div id="app">
+    <div class="panel panel-left panel-cover">
+      <div class="view">
+        <div class="page">
+          <div class="page-content">
+            <div class="block">
+              <h3>Menú</h3>
+              <p>Inicio</p>
+              <p>Categorías</p>
+              <p>Perfil</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="view view-main view-init">
+      <div class="page" data-name="home">
+        <div class="navbar">
+          <div class="navbar-bg"></div>
+          <div class="navbar-inner">
+            <div class="left">
+              <a href="#" class="link panel-open" data-panel="left"><span class="azul">☰</span></a>
+            </div>
+            <div class="title">Awesome</div>
+            <div class="right"><a href="#" class="link">Boton</a></div>
+          </div>
+        </div>
+
+        <div class="page-content">
+          <div class="block">
+            <div class="titulo">Categories</div>
+            <div class="categorias">
+              <div class="chip">
+                <div class="chip-media"><img src="img/fruta.png" width="24" alt="fruta"></div>
+                <div class="chip-label">enlace Doe</div>
+              </div>
+              <div class="chip">
+                <div class="chip-media"><img src="img/Foto 1.jpg" width="24" alt="avatar1"></div>
+                <div class="chip-label">Jane Doe</div>
+              </div>
+              <div class="chip">
+                <div class="chip-media"><img src="img/Foto 1.jpg" width="24" alt="avatar2"></div>
+                <div class="chip-label">Jane Doe</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="block">
+            <div class="row">
+              <div class="col-50">
+                <div class="card producto">
+                  <div class="card-content card-content-padding"><img src="img/fruta.png" alt="producto">
+                    <h3>Big Tasty!</h3>
+                    <p>100% fresco carne de res</p>
+                    <div class="precio">$ 3.85</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-50">
+                <div class="card producto">
+                  <div class="card-content card-content-padding"><img src="img/fruta.png" alt="producto">
+                    <h3>Big Tasty!</h3>
+                    <p>100% fresco carne de res</p>
+                    <div class="precio">$ 3.85</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-50">
+                <div class="card producto">
+                  <div class="card-content card-content-padding"><img src="img/fruta.png" alt="producto">
+                    <h3>Big Tasty!</h3>
+                    <p>100% fresco carne de res</p>
+                    <div class="precio">$ 3.85</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-50">
+                <div class="card producto">
+                  <div class="card-content card-content-padding"><img src="img/fruta.png" alt="producto">
+                    <h3>Big Tasty!</h3>
+                    <p>100% fresco carne de res</p>
+                    <div class="precio">$ 3.85</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="toolbar toolbar-bottom">
+          <div class="toolbar-inner">
+
+            <a href="#" class="link">
+              <i class="material-icons">home</i>
+            </a>
+
+            <a href="#" class="link">
+              <i class="material-icons">shopping_cart</i>
+            </a>
+
+            <a href="#" class="link">
+              <i class="material-icons">download</i>
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/framework7.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
